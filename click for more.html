@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories with Images</title>
+    <style>
+        /* Styles for the body */
+        body {
+            font-family: Arial, sans-serif; /* Sets the font for the body */
+            margin: 0; /* Removes default margin */
+            padding: 20px; /* Adds padding around the body */
+            background-color: #f4f4f4; /* Sets a light gray background color */
+        }
+        
+        /* Styles for each category box */
+        .category {
+            margin-bottom: 40px; /* Adds space below each category */
+            background: white; /* Sets background color to white */
+            border-radius: 8px; /* Rounds the corners of the category box */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow effect */
+            padding: 20px; /* Adds padding inside the category box */
+        }
+        
+        /* Styles for the category heading */
+        .category h2 {
+            margin-top: 0; /* Removes top margin from the heading */
+        }
+        
+        /* Styles for the description text */
+        .description {
+            margin: 10px 0; /* Adds margin above and below the description */
+            font-size: 14px; /* Sets font size for the description */
+            color: #555; /* Sets a darker gray color for the text */
+        }
+        
+        /* Styles for the image grid */
+        .images {
+            display: grid; /* Uses grid layout for images */
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); /* Responsive columns */
+            gap: 10px; /* Adds space between images */
+        }
+        
+        /* Styles for individual images */
+        .images img {
+            width: 100%; /* Makes images responsive */
+            border-radius: 4px; /* Rounds the corners of images */
+            box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1); /* Adds shadow to images */
+            cursor: pointer; /* Changes cursor to pointer on hover */
+        }
+        
+        /* Styles for the enlarged image modal */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed; /* Stays in place */
+            z-index: 1000; /* On top of other content */
+            left: 0;
+            top: 0;
+            width: 100%; /* Full screen */
+            height: 100%; /* Full screen */
+            background-color: rgba(0, 0, 0, 0.8); /* Black background with transparency */
+            justify-content: center; /* Center the image */
+            align-items: center; /* Center the image */
+        }
+        
+        /* Styles for the image inside the modal */
+        .modal img {
+            max-width: 90%; /* Responsive max width */
+            max-height: 90%; /* Responsive max height */
+        }
+    </style>
+</head>
+<body>
+<!-- Modal for displaying enlarged images -->
+    <div class="modal" id="modal" onclick="closeModal()">
+        <img id="modal-img" src="" alt="Enlarged Image"> <!-- Image element to show the enlarged image -->
+    </div>
+<!-- Category for Madang Resort Hotel -->
+    <div class="category">
+        <h2>Madang Resort Hotel</h2>
+        <p class="description"><b>Madang Resort is a picturesque destination located in Madang, Papua New Guinea. Nestled along the waterfront, the resort offers stunning views of the ocean and surrounding lush landscapes. It features a range of accommodations, from comfortable rooms to luxurious bungalows, catering to both leisure and business travelers. Guests can enjoy various amenities, including swimming pools, restaurants serving local and international cuisine, and access to water sports and diving adventures. The resort is known for its warm hospitality and serves as a gateway to explore the natural beauty and cultural richness of the region.</b></p>
+        <!-- Images associated with Madang Resort Hotel -->
+        <div class="images">
+            <img src="Madang Resort/1.jpg" alt="Image 1" onclick="openModal(this.src)">
+            <img src="Madang Resort/2.jpg" alt="Image 2" onclick="openModal(this.src)">
+            <img src="Madang Resort/3.jpg" alt="Image 3" onclick="openModal(this.src)">
+            <img src="Madang Resort/4.jpg" alt="Image 4" onclick="openModal(this.src)">
+            <img src="Madang Resort/5.jpg" alt="Image 5" onclick="openModal(this.src)">
+            <img src="Madang Resort/6.jpg" alt="Image 6" onclick="openModal(this.src)">
+            <img src="Madang Resort/7.jpg" alt="Image 7" onclick="openModal(this.src)">
+            <img src="Madang Resort/8.jpg" alt="Image 8" onclick="openModal(this.src)">
+            <img src="Madang Resort/44978514n.jpg" alt="Image 9" onclick="openModal(this.src)">
+            <img src="Madang Resort/1.jpg" alt="Image 10" onclick="openModal(this.src)">
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Kalibobo Light House</h2>
+        <p class="description"><b>TKalibob Light, located in Madang, Papua New Guinea, is a captivating tourist attraction renowned for its stunning coastal views and historical significance. This lighthouse, built in the early 20th century, not only guides ships safely but also offers visitors a glimpse into the region's maritime heritage. Surrounded by lush landscapes and crystal-clear waters, it serves as a perfect backdrop for photography and exploration. Tourists can enjoy local culture and delicious seafood nearby, making it a delightful stop for those seeking adventure and relaxation. Kalibob Light embodies the natural beauty and rich history that define Madang's charm.</p></b>
+        <div class="images">
+            <img src="Light house/44978514n.jpg" alt="Image 1" onclick="openModal(this.src)">
+            <img src="Light house/449335886_.jpg" alt="Image 2" onclick="openModal(this.src)">
+            <img src="Light house/9.jpg" alt="Image 3" onclick="openModal(this.src)">
+            <img src="Light house/1.jpg" alt="Image 4" onclick="openModal(this.src)">
+            <img src="Light house/8.jpg" alt="Image 5" onclick="openModal(this.src)">
+            <img src="Light house/6.jpg" alt="Image 6" onclick="openModal(this.src)">
+            <img src="Light house/5.jpg" alt="Image 7" onclick="openModal(this.src)">
+            <img src="Light house/4.jpg" alt="Image 8" onclick="openModal(this.src)">
+            <img src="Light house/3.jpg" alt="Image 9" onclick="openModal(this.src)">
+            <img src="Light house/2.jpg" alt="Image 10" onclick="openModal(this.src)">
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Masin Gun Beach</h2>
+        <p class="description"><b>Madang Masin Gun Beach is a stunning destination known for its pristine natural beauty and vibrant marine life. Nestled in the picturesque coastal town of Madang, Papua New Guinea, this beach offers crystal-clear waters perfect for snorkeling and diving enthusiasts. Tourists can explore colorful coral reefs and diverse underwater ecosystems, making it a paradise for nature lovers. The surrounding lush landscapes provide opportunities for hiking and cultural experiences with local communities. With its serene atmosphere and breathtaking scenery, Madang Masin Gun Beach is an ideal spot for relaxation and adventure, attracting travelers seeking both tranquility and excitement.</p></b>
+        <div class="images">
+            <img src="Masin Gun Beach/1.jpg" alt="Image 1" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/2.jpg" alt="Image 2" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/3.jpg" alt="Image 3" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/4.jpg" alt="Image 4" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/5.jpg" alt="Image 5" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/6.jpg" alt="Image 6" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/7.jpg" alt="Image 7" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/8.jpg" alt="Image 8" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/10.jpg" alt="Image 9" onclick="openModal(this.src)">
+            <img src="Masin Gun Beach/9.jpg" alt="Image 10" onclick="openModal(this.src)">
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Corol Reefs</h2>
+        <p class="description"><b>The coral reefs of Madang, Papua New Guinea, are a major draw for ecotourism, attracting visitors with their stunning underwater landscapes and diverse marine life. Known for crystal-clear waters, these reefs offer exceptional snorkeling and diving opportunities, showcasing vibrant coral formations and a plethora of fish species. Tourists can engage in guided reef tours, marine conservation activities, and cultural experiences with local communities. However, sustainable tourism practices are essential to protect these delicate ecosystems from threats like overfishing and pollution. By promoting responsible travel, Madang can preserve its coral reefs while providing unforgettable experiences for nature lovers.</p></b>
+        <div class="images">
+            <img src="Corol Reefs/1.jpg" alt="Image 1" onclick="openModal(this.src)">
+            <img src="Corol Reefs/2.jpg" alt="Image 2" onclick="openModal(this.src)">
+            <img src="Corol Reefs/3.jpg" alt="Image 3" onclick="openModal(this.src)">
+            <img src="Corol Reefs/4.jpg" alt="Image 4" onclick="openModal(this.src)">
+            <img src="Corol Reefs/5.jpg" alt="Image 5" onclick="openModal(this.src)">
+            <img src="Corol Reefs/6.jpg" alt="Image 6" onclick="openModal(this.src)">
+            <img src="Corol Reefs/7.jpg" alt="Image 7" onclick="openModal(this.src)">
+            <img src="Corol Reefs/11.jpg" alt="Image 8" onclick="openModal(this.src)">
+            <img src="Corol Reefs/10.jpg" alt="Image 9" onclick="openModal(this.src)">
+            <img src="Corol Reefs/9.jpg" alt="Image 10" onclick="openModal(this.src)">
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Islands</h2>
+        <p class="description"><b>The islands of Madang feature crystal-clear waters, vibrant coral reefs, and lush landscapes, making them a prime destination for snorkeling, diving, and eco-tourism. Visitors can explore traditional villages, experience local customs, and savor fresh seafood. The area's diverse marine life and unique attractions, such as the historic Madang town and nearby volcanic islands, offer unforgettable experiences. With its welcoming atmosphere and breathtaking scenery, Madang stands out as a hidden gem for adventurous travelers seeking an authentic getaway.</p></b>
+        <div class="images">
+            <img src="Islands/1.jpg" alt="Image 1" onclick="openModal(this.src)">
+            <img src="Islands/.jpg" alt="Image 2" onclick="openModal(this.src)">
+            <img src="Islands/3.jpg" alt="Image 3" onclick="openModal(this.src)">
+            <img src="Islands/4.jpg" alt="Image 4" onclick="openModal(this.src)">
+            <img src="Islands/5.jpg" alt="Image 5" onclick="openModal(this.src)">
+            <img src="Islands/6.jpg" alt="Image 6" onclick="openModal(this.src)">
+            <img src="Islands/7.jpg" alt="Image 7" onclick="openModal(this.src)">
+            <img src="Islands/8.jpg" alt="Image 8" onclick="openModal(this.src)">
+            <img src="Islands/9.jpg" alt="Image 9" onclick="openModal(this.src)">
+            <img src="Islands/10.jpg" alt="Image 10" onclick="openModal(this.src)">
+        </div>
+    </div>
+  
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modal-img').src = src; // Set the source of the modal image
+            document.getElementById('modal').style.display = 'flex'; // Show the modal
+        }
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none'; // Hide the modal
+        }
+    </script>
+
+</body>
+</html>
